@@ -1,0 +1,5 @@
+Comentei as modificações
+Mudei o driver de A4988 para DRV8825
+Ajustar os micropassos de acordo com o DRV8825
+Ver qual a função para os micropassos do fuso
+Mudança no tipo de LCD
